@@ -1,0 +1,13 @@
+,0
+keyword_count,0.181
+suspicious_tld,0.1134
+is_https,0.0976
+path_length,0.0627
+host_length,0.0569
+brand_not_in_domain,0.0559
+longest_token_length,0.0535
+num_dots,0.0384
+url_entropy,0.0344
+num_subdomains,0.0309
+url_length,0.0299
+digit_ratio,0.0276

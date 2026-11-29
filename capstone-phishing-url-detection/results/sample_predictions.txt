@@ -1,0 +1,8 @@
+Model: Random Forest
+
+LEGITIMATE  (phishing probability 0.50%)  https://www.google.com/search?q=cats
+PHISHING    (phishing probability 100.00%)  http://paypal.secure-login-x9f2.xyz/verify/a8Fk2pQ
+PHISHING    (phishing probability 100.00%)  http://192.168.4.7/paypal/login.php
+PHISHING    (phishing probability 82.00%)  http://paypa1.com/login
+LEGITIMATE  (phishing probability 18.00%)  https://accounts.google.com/login
+LEGITIMATE  (phishing probability 0.00%)  https://www.amazon.in/gp/help
